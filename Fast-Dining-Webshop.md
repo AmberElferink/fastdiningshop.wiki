@@ -1,0 +1,2 @@
+
+This is a small web shop made for the web technology course. The main focus was to create a functioning website, with both front- and backend using HTML, CSS, Javascript, NodeJs with ExpressJs and an SQLite database. It includes a login (sessions), register, update profile, buying products and order history. It received the grade 9.75/10.
